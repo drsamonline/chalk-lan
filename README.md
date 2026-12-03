@@ -1,5 +1,11 @@
 # Chalk
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="chalk-lan — A shared whiteboard for the room: everyone on the same Wi-Fi draws on the same board, live." width="100%">
+</p>
+<!-- visual:end -->
+
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 
 <p>
